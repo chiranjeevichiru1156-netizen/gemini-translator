@@ -1,0 +1,6 @@
+streamlit
+google-genai
+gTTS
+PyPDF2
+pandas
+openpyxl
